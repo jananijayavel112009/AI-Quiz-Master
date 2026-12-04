@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>AI Quiz Master</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+    <h1>✦ AI QUIZ MASTER</h1>
+    <p>SMART LEARNING PLATFORM</p>
+</header>
+
+<div class="container">
+    <h2>Test Your Knowledge!</h2>
+    <p>Learn • Practice • Improve</p>
+
+    <form id="quizForm">
+        <label>Select Subject</label>
+        <select id="subject">
+            <option value="C Programming">C Programming</option>
+            <option value="Computer Science">Computer Science</option>
+            <option value="Mathematics">Mathematics</option>
+            <option value="General Knowledge">General Knowledge</option>
+        </select>
+
+        <label>Select Difficulty</label>
+        <select id="level">
+            <option>Easy</option>
+            <option>Medium</option>
+            <option>Hard</option>
+        </select>
+
+        <label>Number of Questions</label>
+        <select id="count">
+            <option value="5">5 Questions</option>
+            <option value="8">8 Questions</option>
+            <option value="10">10 Questions</option>
+        </select>
+
+        <button type="submit">Generate My Quiz</button>
+    </form>
+
+    <div id="quizPanel" class="hidden">
+        <h2 id="questionText"></h2>
+        <div id="options"></div>
+        <p id="feedback"></p>
+        <button id="nextBtn" disabled>Next Question</button>
+    </div>
+
+    <div id="resultPanel" class="hidden">
+        <h2>Quiz Completed!</h2>
+        <h1 id="scoreText"></h1>
+        <p id="resultMessage"></p>
+        <button id="restartBtn">Try Again</button>
+    </div>
+    <p id="status"></p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
