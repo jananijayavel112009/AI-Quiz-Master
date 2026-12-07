@@ -1,14 +1,14 @@
 body {
     font-family: Arial, sans-serif;
     background: linear-gradient(135deg, #667eea, #764ba2, #ff758c);
-    color: white;
+    color: baby pink;
     text-align: center;
     padding: 30px;
     min-height: 100vh;
 }
 
 .container {
-    background: white;
+    background: baby pink;
     color: #333;
     max-width: 420px;
     margin: 40px auto;
@@ -37,7 +37,7 @@ input, select {
 
 button {
     background: linear-gradient(90deg, #667eea, #764ba2);
-    color: white;
+    color: baby pink;
     padding: 14px 25px;
     border: none;
     border-radius: 10px;
